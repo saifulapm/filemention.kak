@@ -7,13 +7,17 @@ A [Kakoune](https://kakoune.org) port of
 type `@` in a Markdown/AsciiDoc/commit buffer, an inline file picker opens;
 pick a file and its project-relative path is inserted as a mention.
 
+![demo](demo.gif)
+
 ```
 See @                  ->   picker opens, choose docs/usage.md
 See @docs/usage.md          mention inserted, you keep typing
 
-Ref [@                 ->   choose docs/usage.md
-Ref [@usage.md](docs/usage.md)   markdown-link form
+Ref [@                 ->   choose docs/architecture.md
+Ref [@architecture.md](docs/architecture.md)   markdown-link form
 ```
+
+> The GIF is generated from [`demo.tape`](demo.tape) — regenerate with `vhs demo.tape`.
 
 ## Features
 
